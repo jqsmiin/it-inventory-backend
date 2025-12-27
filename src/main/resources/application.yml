@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: it-inventory-backend
+  main:
+    web-application-type: servlet
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+uploadthing:
+  base-url: https://api.uploadthing.com
+  route-slug: inventoryFiles
+
+
